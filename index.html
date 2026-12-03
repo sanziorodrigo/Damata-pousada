@@ -628,7 +628,7 @@
   var indiceAtual = 0;
 
   function abrirLightbox(el){
-    var galeria = el.closest('.room-photos, .area-gallery, .lazer-gallery');
+    var galeria = el.closest('.room-photos, .area-gallery, .lazer-gallery, .arredores-grid');
     if(galeria){
       galeriaAtual = Array.prototype.slice.call(galeria.querySelectorAll('img'));
     } else {
@@ -781,13 +781,22 @@
     </div>
     <div class="arredores-grid">
       <div class="arredores-item">
-        <img src="img/0a58d370586c.jpg" alt="Praia de Itamambuca vazia, com montanhas e neblina ao fundo" loading="lazy">
+        <img src="img/praia-1.jpg" alt="O rio de Itamambuca serpenteando até o mar, aos pés da Mata Atlântica" loading="lazy" onclick="abrirLightbox(this)" style="cursor:zoom-in;">
       </div>
       <div class="arredores-item">
-        <img src="img/820698f4e1e2.jpg" alt="Caminho de acesso à Praia de Itamambuca, cercado pela Mata Atlântica" loading="lazy">
+        <img src="img/praia-2.jpg" alt="Famílias no rio raso de águas calmas, com a serra ao fundo" loading="lazy" onclick="abrirLightbox(this)" style="cursor:zoom-in;">
       </div>
       <div class="arredores-item">
-        <img src="img/4b9220fefb9a.jpg" alt="Ondas quebrando na Praia de Itamambuca" loading="lazy">
+        <img src="img/praia-3.jpg" alt="Costão de pedras e ondas na Praia de Itamambuca" loading="lazy" onclick="abrirLightbox(this)" style="cursor:zoom-in;">
+      </div>
+      <div class="arredores-item">
+        <img src="img/praia-4.jpg" alt="Areia branca e o rio encontrando a mata" loading="lazy" onclick="abrirLightbox(this)" style="cursor:zoom-in;">
+      </div>
+      <div class="arredores-item">
+        <img src="img/praia-5.jpg" alt="Ondas quebrando junto ao costão coberto de mata" loading="lazy" onclick="abrirLightbox(this)" style="cursor:zoom-in;">
+      </div>
+      <div class="arredores-item">
+        <img src="img/praia-6.jpg" alt="Faixa de areia e mar azul em Itamambuca" loading="lazy" onclick="abrirLightbox(this)" style="cursor:zoom-in;">
       </div>
     </div>
     <div class="arredores-videos">
